@@ -2,6 +2,7 @@ import  Header  from "./components/Header"
 import  PokeCard  from "./components/PokeCard"
 import  SideNav  from "./components/SideNav"
 import { useState } from "react"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 function App() {
 
@@ -28,6 +29,7 @@ function App() {
         showSideMenu={showSideMenu}
       /> {/* primary navigathion method on larger device size */}
       <PokeCard selectedPokemone={selectedPokemone}/>  
+      <SpeedInsights />
     </>
   )
 }
